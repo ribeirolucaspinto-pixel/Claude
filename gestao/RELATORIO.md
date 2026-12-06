@@ -1,6 +1,6 @@
 # Relatório do @souolucasribeiro
 
-Atualizado em 2026-12-06. Seguidores: **32094**.
+Atualizado em 2026-12-06. Seguidores: **32100**.
 
 Score = (comentários + compartilhamentos + salvamentos) por mil contas alcançadas.
 
@@ -8,11 +8,11 @@ Score = (comentários + compartilhamentos + salvamentos) por mil contas alcança
 
 | Data | Tipo | Score | Alcance | Coment. | Compart. | Salvos | Curtidas | Post |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-25 | REELS | 53 | 321 | 14 | 3 | 0 | 5 | [Mais de 1.220 imóveis do Santander vão a leilão dia 27.](https://www.instagram.com/reel/DgLZ72-gMET/) |
 | 2026-11-07 | REELS | 44.6 | 359 | 6 | 5 | 5 | 2 | [Apartamento em São Paulo com 20 mil de entrada. Eu te mostro onde achar.](https://www.instagram.com/reel/Dfc5GwWOcKq/) |
-| 2026-11-25 | REELS | 43.9 | 319 | 12 | 2 | 0 | 5 | [Mais de 1.220 imóveis do Santander vão a leilão dia 27.](https://www.instagram.com/reel/DgLZ72-gMET/) |
-| 2026-11-14 | REELS | 39 | 1460 | 16 | 19 | 22 | 28 | [Compraria ou não compraria? Leilão de imóveis pra iniciantes.](https://www.instagram.com/reel/Dfu_1coMqFA/) |
+| 2026-11-14 | REELS | 39.7 | 1460 | 16 | 20 | 22 | 28 | [Compraria ou não compraria? Leilão de imóveis pra iniciantes.](https://www.instagram.com/reel/Dfu_1coMqFA/) |
 | 2026-11-06 | REELS | 38.9 | 334 | 2 | 6 | 5 | 6 | [Siga @souolucasribeiro](https://www.instagram.com/reel/DfaZ_G1sITh/) |
-| 2026-12-05 | CARROSSEL | 31.6 | 316 | 0 | 4 | 6 | 2 | [Atrasou o financiamento da Caixa? Tem um prazo que, se passar, pagar o atraso nã](https://www.instagram.com/p/DgkWK6giHEw/) |
+| 2026-12-05 | CARROSSEL | 30.8 | 390 | 2 | 4 | 6 | 2 | [Atrasou o financiamento da Caixa? Tem um prazo que, se passar, pagar o atraso nã](https://www.instagram.com/p/DgkWK6giHEw/) |
 
 ## 5 piores
 

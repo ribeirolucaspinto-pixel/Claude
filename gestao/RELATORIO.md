@@ -1,6 +1,6 @@
 # Relatório do @souolucasribeiro
 
-Atualizado em 2026-12-06. Seguidores: **32100**.
+Atualizado em 2026-12-07. Seguidores: **32101**.
 
 Score = (comentários + compartilhamentos + salvamentos) por mil contas alcançadas.
 
@@ -12,7 +12,7 @@ Score = (comentários + compartilhamentos + salvamentos) por mil contas alcança
 | 2026-11-07 | REELS | 44.6 | 359 | 6 | 5 | 5 | 2 | [Apartamento em São Paulo com 20 mil de entrada. Eu te mostro onde achar.](https://www.instagram.com/reel/Dfc5GwWOcKq/) |
 | 2026-11-14 | REELS | 39.7 | 1460 | 16 | 20 | 22 | 28 | [Compraria ou não compraria? Leilão de imóveis pra iniciantes.](https://www.instagram.com/reel/Dfu_1coMqFA/) |
 | 2026-11-06 | REELS | 38.9 | 334 | 2 | 6 | 5 | 6 | [Siga @souolucasribeiro](https://www.instagram.com/reel/DfaZ_G1sITh/) |
-| 2026-12-05 | CARROSSEL | 30.8 | 390 | 2 | 4 | 6 | 2 | [Atrasou o financiamento da Caixa? Tem um prazo que, se passar, pagar o atraso nã](https://www.instagram.com/p/DgkWK6giHEw/) |
+| 2026-12-05 | CARROSSEL | 28.2 | 425 | 2 | 4 | 6 | 2 | [Atrasou o financiamento da Caixa? Tem um prazo que, se passar, pagar o atraso nã](https://www.instagram.com/p/DgkWK6giHEw/) |
 
 ## 5 piores
 

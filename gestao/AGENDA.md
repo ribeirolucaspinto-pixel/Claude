@@ -1,12 +1,17 @@
 # Agenda do Instagram
 
-Atualizado em 14/12/2026, 03:42.
+Atualizado em 14/12/2026, 10:37.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
+| 14/12/2026, 17:00 | REELS | sim | aguardando | Piso estufado assim assusta muita gente. Pra mim é oportunidade. |
+| 15/12/2026, 17:00 | REELS | sim | aguardando | Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo |
+| 16/12/2026, 17:00 | REELS | sim | aguardando | Arrematar pra vender ou pra alugar? A resposta depende do seu caixa. |
+| 17/12/2026, 17:00 | REELS | sim | aguardando | Leilão judicial parcelado é sem juros. Mas tem duas coisas que pouca g |
+| 18/12/2026, 17:00 | REELS | sim | aguardando | A Caixa tem milhares de imóveis à venda com metade do preço ou menos.  |
 
 ## Publicados recentes
 

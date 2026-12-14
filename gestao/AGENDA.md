@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 14/12/2026, 10:37.
+Atualizado em 14/12/2026, 17:26.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 14/12/2026, 17:00 | REELS | sim | aguardando | Piso estufado assim assusta muita gente. Pra mim é oportunidade. |
 | 15/12/2026, 17:00 | REELS | sim | aguardando | Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo |
 | 16/12/2026, 17:00 | REELS | sim | aguardando | Arrematar pra vender ou pra alugar? A resposta depende do seu caixa. |
 | 17/12/2026, 17:00 | REELS | sim | aguardando | Leilão judicial parcelado é sem juros. Mas tem duas coisas que pouca g |
@@ -17,6 +16,7 @@ Atualizado em 14/12/2026, 10:37.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 14/12/2026, 17:26 | REELS | https://www.instagram.com/reel/Dg8TsaGBL_R/ | Piso estufado assim assusta muita gente. Pra mim é oportunidade. |
 | 30/10/2026, 08:38 | CARROSSEL | https://www.instagram.com/p/DfHfgSfmMTA/ | Um aluno ouviu do ocupante: “pode comprar que eu compro de você”. Ele  |
 | 29/10/2026, 20:03 | REELS | https://www.instagram.com/reel/DfGJHVhCdjJ/ | Ele perdeu a casa pro banco e prometeu derrubar tudo antes de entregar |
 | 29/10/2026, 18:48 | REELS | https://www.instagram.com/reel/DfGAb3zgMSL/ | Ele perdeu a casa pro banco e prometeu derrubar tudo antes de entregar |

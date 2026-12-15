@@ -1,6 +1,6 @@
 # Relatório do @souolucasribeiro
 
-Atualizado em 2026-12-15. Seguidores: **32372**.
+Atualizado em 2026-12-15. Seguidores: **32380**.
 
 Score = (comentários + compartilhamentos + salvamentos) por mil contas alcançadas.
 
@@ -10,9 +10,9 @@ Score = (comentários + compartilhamentos + salvamentos) por mil contas alcança
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-25 | REELS | 50.6 | 336 | 14 | 3 | 0 | 5 | [Mais de 1.220 imóveis do Santander vão a leilão dia 27.](https://www.instagram.com/reel/DgLZ72-gMET/) |
 | 2026-11-14 | REELS | 40.1 | 1470 | 16 | 20 | 23 | 28 | [Compraria ou não compraria? Leilão de imóveis pra iniciantes.](https://www.instagram.com/reel/Dfu_1coMqFA/) |
-| 2026-12-09 | REELS | 35.9 | 1643 | 13 | 23 | 23 | 40 | [Imposto no imóvel: isso presta ou é melhor fugir?](https://www.instagram.com/reel/Dgvy2hTOmm4/) |
-| 2026-11-23 | REELS | 27.5 | 400 | 7 | 4 | 0 | 2 | [Até dia 27, a Caixa tem mais de 5 mil imóveis de leilão aceitando financiamento.](https://www.instagram.com/reel/DgGP_XNgsnq/) |
-| 2026-12-05 | CARROSSEL | 24.6 | 569 | 2 | 6 | 6 | 3 | [Atrasou o financiamento da Caixa? Tem um prazo que, se passar, pagar o atraso nã](https://www.instagram.com/p/DgkWK6giHEw/) |
+| 2026-12-09 | REELS | 36.4 | 1649 | 13 | 24 | 23 | 40 | [Imposto no imóvel: isso presta ou é melhor fugir?](https://www.instagram.com/reel/Dgvy2hTOmm4/) |
+| 2026-11-23 | REELS | 27.4 | 401 | 7 | 4 | 0 | 2 | [Até dia 27, a Caixa tem mais de 5 mil imóveis de leilão aceitando financiamento.](https://www.instagram.com/reel/DgGP_XNgsnq/) |
+| 2026-12-05 | CARROSSEL | 24.5 | 572 | 2 | 6 | 6 | 3 | [Atrasou o financiamento da Caixa? Tem um prazo que, se passar, pagar o atraso nã](https://www.instagram.com/p/DgkWK6giHEw/) |
 
 ## 5 piores
 

@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 16/12/2026, 08:36.
+Atualizado em 16/12/2026, 08:41.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 16/12/2026, 08:40 | CARROSSEL | sim | aguardando | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
 | 16/12/2026, 17:00 | REELS | sim | aguardando | Arrematar pra vender ou pra alugar? A resposta depende do seu caixa. |
 | 17/12/2026, 17:00 | REELS | sim | aguardando | Leilão judicial parcelado é sem juros. Mas tem duas coisas que pouca g |
 | 18/12/2026, 17:00 | REELS | sim | aguardando | A Caixa tem milhares de imóveis à venda com metade do preço ou menos.  |
@@ -16,6 +15,7 @@ Atualizado em 16/12/2026, 08:36.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 16/12/2026, 08:41 | CARROSSEL | https://www.instagram.com/p/DhAhQHqmm_a/ | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
 | 15/12/2026, 17:02 | REELS | https://www.instagram.com/reel/Dg-1uJkhb8j/ | Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo |
 | 14/12/2026, 17:26 | REELS | https://www.instagram.com/reel/Dg8TsaGBL_R/ | Piso estufado assim assusta muita gente. Pra mim é oportunidade. |
 | 30/10/2026, 08:38 | CARROSSEL | https://www.instagram.com/p/DfHfgSfmMTA/ | Um aluno ouviu do ocupante: “pode comprar que eu compro de você”. Ele  |

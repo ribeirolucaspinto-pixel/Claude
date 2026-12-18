@@ -1,12 +1,13 @@
 # Agenda do Instagram
 
-Atualizado em 18/12/2026, 12:13.
+Atualizado em 18/12/2026, 15:13.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
+| 18/12/2026, 15:10 | REELS | sim | erro: upload do vídeo: 400 {"debug_info":{"retriable":false,"type":"Processi | Todo mundo comemorou a queda dos juros do Minha Casa, Minha Vida pensa |
 | 18/12/2026, 17:00 | REELS | sim | aguardando | A Caixa tem milhares de imóveis à venda com metade do preço ou menos.  |
 
 ## Publicados recentes

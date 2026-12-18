@@ -1,6 +1,6 @@
 # Relatório do @souolucasribeiro
 
-Atualizado em 2026-12-17. Seguidores: **32433**.
+Atualizado em 2026-12-18. Seguidores: **32450**.
 
 Score = (comentários + compartilhamentos + salvamentos) por mil contas alcançadas.
 
@@ -8,11 +8,11 @@ Score = (comentários + compartilhamentos + salvamentos) por mil contas alcança
 
 | Data | Tipo | Score | Alcance | Coment. | Compart. | Salvos | Curtidas | Post |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-25 | REELS | 53.3 | 338 | 14 | 3 | 1 | 5 | [Mais de 1.220 imóveis do Santander vão a leilão dia 27.](https://www.instagram.com/reel/DgLZ72-gMET/) |
-| 2026-11-14 | REELS | 40.1 | 1470 | 16 | 20 | 23 | 28 | [Compraria ou não compraria? Leilão de imóveis pra iniciantes.](https://www.instagram.com/reel/Dfu_1coMqFA/) |
-| 2026-12-15 | REELS | 37.8 | 291 | 4 | 3 | 4 | 5 | [Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo passar.](https://www.instagram.com/reel/Dg-1uJkhb8j/) |
-| 2026-12-09 | REELS | 36.1 | 1664 | 13 | 24 | 23 | 42 | [Imposto no imóvel: isso presta ou é melhor fugir?](https://www.instagram.com/reel/Dgvy2hTOmm4/) |
-| 2026-11-23 | REELS | 27.4 | 402 | 7 | 4 | 0 | 2 | [Até dia 27, a Caixa tem mais de 5 mil imóveis de leilão aceitando financiamento.](https://www.instagram.com/reel/DgGP_XNgsnq/) |
+| 2026-11-25 | REELS | 52.8 | 341 | 14 | 3 | 1 | 5 | [Mais de 1.220 imóveis do Santander vão a leilão dia 27.](https://www.instagram.com/reel/DgLZ72-gMET/) |
+| 2026-12-15 | REELS | 44.1 | 295 | 6 | 3 | 4 | 5 | [Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo passar.](https://www.instagram.com/reel/Dg-1uJkhb8j/) |
+| 2026-11-14 | REELS | 40.1 | 1472 | 16 | 20 | 23 | 28 | [Compraria ou não compraria? Leilão de imóveis pra iniciantes.](https://www.instagram.com/reel/Dfu_1coMqFA/) |
+| 2026-12-09 | REELS | 36 | 1667 | 13 | 24 | 23 | 42 | [Imposto no imóvel: isso presta ou é melhor fugir?](https://www.instagram.com/reel/Dgvy2hTOmm4/) |
+| 2026-11-23 | REELS | 27.3 | 403 | 7 | 4 | 0 | 2 | [Até dia 27, a Caixa tem mais de 5 mil imóveis de leilão aceitando financiamento.](https://www.instagram.com/reel/DgGP_XNgsnq/) |
 
 ## 5 piores
 
@@ -21,7 +21,7 @@ Score = (comentários + compartilhamentos + salvamentos) por mil contas alcança
 | 2026-11-25 | CARROSSEL | 0 | 165 | 0 | 0 | 0 | 1 | [O aluguel tá subindo bem mais rápido que o preço do imóvel. E isso não dura pra ](https://www.instagram.com/p/DgLm7f6FcrI/) |
 | 2026-11-28 | CARROSSEL | 0 | 378 | 0 | 0 | 0 | 3 | [O 13º vai colocar R$ 399 bilhões no bolso dos brasileiros este ano. A maior part](https://www.instagram.com/p/DgSUlHOlYty/) |
 | 2026-12-02 | CARROSSEL | 0 | 220 | 0 | 0 | 0 | 1 | [O Banco Central parou de cortar o juro. A Selic ficou travada em 13,75%.](https://www.instagram.com/p/DgcnJqiBPN5/) |
-| 2026-12-04 | CARROSSEL | 0 | 145 | 0 | 0 | 0 | 1 | [O Brasil bateu recorde de empresas em recuperação judicial. E isso tem a ver com](https://www.instagram.com/p/Dghwvz6IFTn/) |
-| 2026-12-07 | REELS | 0 | 327 | 0 | 0 | 0 | 3 | [O preço dos imóveis vai disparar. E isso já tá acontecendo.](https://www.instagram.com/reel/DgqpirhsL5v/) |
+| 2026-12-04 | CARROSSEL | 0 | 146 | 0 | 0 | 0 | 1 | [O Brasil bateu recorde de empresas em recuperação judicial. E isso tem a ver com](https://www.instagram.com/p/Dghwvz6IFTn/) |
+| 2026-12-07 | REELS | 0 | 328 | 0 | 0 | 0 | 3 | [O preço dos imóveis vai disparar. E isso já tá acontecendo.](https://www.instagram.com/reel/DgqpirhsL5v/) |
 
 Tabela completa em metricas/posts.csv; evolução de seguidores em metricas/conta.csv.

@@ -4,9 +4,6 @@
   "aprovado": true,
   "legenda": "Todo mundo comemorou a queda dos juros do Minha Casa, Minha Vida pensando em comprar. Eu comemorei por outro motivo.\n\nO Conselho do FGTS cortou os juros da Faixa 3 de 8,16% para 7,5% e da Classe Média de 10% para 9% ao ano. Nas Faixas 1 e 2, o teto do imóvel chegou a R$ 290 mil nas cidades grandes.\n\nComo o banco só aprova parcela de até 30% da renda, parcela menor significa mais família aprovada. E mais família aprovada é mais comprador pro imóvel que eu arremato com desconto no leilão.\n\nComenta LEILÃO que eu te mando como eu encontro imóvel abaixo do mercado.\n\n#minhacasaminhavida #fgts #leilaodeimoveis #financiamentoimobiliario #imoveis",
   "midias": [
-    "fila/midia/20261218-1510-reels-react-mcmv-juros/01.mp4"
-  ],
-  "status": "erro",
-  "erro": "upload do vídeo: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "tentativas": 1
+    "https://raw.githubusercontent.com/ribeirolucaspinto-pixel/Claude/reels-midia/fila/midia/20261218-1510-reels-react-mcmv-juros/01.mp4"
+  ]
 }

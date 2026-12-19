@@ -1,18 +1,18 @@
 # Agenda do Instagram
 
-Atualizado em 19/12/2026, 15:53.
+Atualizado em 19/12/2026, 18:56.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 19/12/2026, 17:00 | REELS | sim | aguardando | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
 
 ## Publicados recentes
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 19/12/2026, 18:56 | REELS | https://www.instagram.com/reel/DhJWBefRKkI/ | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
 | 19/12/2026, 13:02 | CARROSSEL | https://www.instagram.com/p/DhItgvqp36Y/ | Numa conversa, uma pessoa me disse: já fiz curso de leilão e nunca dei |
 | 18/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhGkAm0xCOk/ | A Caixa tem milhares de imóveis à venda com metade do preço ou menos.  |
 | 18/12/2026, 15:17 | REELS | https://www.instagram.com/reel/DhGYGL0N19d/ | Todo mundo comemorou a queda dos juros do Minha Casa, Minha Vida pensa |

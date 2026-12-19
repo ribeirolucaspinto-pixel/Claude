@@ -1,12 +1,13 @@
 # Agenda do Instagram
 
-Atualizado em 19/12/2026, 13:02.
+Atualizado em 19/12/2026, 13:04.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
+| 19/12/2026, 17:00 | REELS | sim | aguardando | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
 
 ## Publicados recentes
 

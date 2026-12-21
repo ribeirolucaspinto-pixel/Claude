@@ -1,14 +1,33 @@
 # Agenda do Instagram
 
-Atualizado em 21/12/2026, 09:44.
+Atualizado em 21/12/2026, 09:48.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
+| 21/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno achou uma sala comercial avaliada em R$ 450 mil por R$ 144 m |
 | 21/12/2026, 17:00 | REELS | sim | aguardando | Leilão da Caixa: faz ou foge? |
+| 22/12/2026, 12:00 | CARROSSEL | sim | aguardando | Minha aluna arrematou um apartamento com 1% do bolso. E quem contou o  |
 | 22/12/2026, 17:00 | REELS | sim | aguardando | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
+| 23/12/2026, 12:00 | CARROSSEL | sim | aguardando | Uma pessoa me disse numa conversa: eu não tenho coragem de tirar uma f |
+| 24/12/2026, 12:00 | CARROSSEL | sim | aguardando | Primeira casa do meu aluno: arrematou por R$ 26 mil. A Caixa avaliou e |
+| 25/12/2026, 12:00 | CARROSSEL | sim | aguardando | Quando o morador quer comprar o imóvel que eu arrematei, eu não faço n |
+| 26/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno entrou na mentoria dia 29 de maio. Dois meses depois, já tin |
+| 27/12/2026, 12:00 | CARROSSEL | sim | aguardando | No encontro da mentoria, analisei ao vivo uma casa de R$ 146 mil. A av |
+| 28/12/2026, 12:00 | CARROSSEL | sim | aguardando | Lembra do meu aluno que vendeu o imóvel do leilão pro próprio morador? |
+| 29/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno arrematou o primeiro imóvel em Goiás. O morador tinha reform |
+| 30/12/2026, 12:00 | CARROSSEL | sim | aguardando | A avaliação da Caixa veio R$ 21 mil acima da matrícula. E isso mudou o |
+| 31/12/2026, 12:00 | CARROSSEL | sim | aguardando | Arrematou. E agora? É aqui que muita gente perde dinheiro. |
+| 01/01/2027, 12:00 | CARROSSEL | sim | aguardando | Quem trabalha há 16 anos em banco me disse: eu vendo financiamento a v |
+| 02/01/2027, 12:00 | CARROSSEL | sim | aguardando | Uma pessoa que já investe em Airbnb me disse: tenho dinheiro, mas tenh |
+| 03/01/2027, 12:00 | CARROSSEL | sim | aguardando | Quem é engenheiro PJ me disse: minha renda não é fixa, banco nenhum va |
+| 04/01/2027, 12:00 | CARROSSEL | sim | aguardando | Eu e meus sócios compramos um imóvel de leilão por R$ 29 mil. Três mes |
+| 05/01/2027, 12:00 | CARROSSEL | sim | aguardando | Meu aluno arrematou por R$ 15.300 uma casa avaliada em R$ 153 mil. E q |
+| 06/01/2027, 12:00 | CARROSSEL | sim | aguardando | A casa que meu aluno arrematou estava invadida. Tinha gato de água, de |
+| 07/01/2027, 12:00 | CARROSSEL | sim | aguardando | Em julho meu aluno me perguntou quanto tempo a gente levou pra primeir |
+| 08/01/2027, 12:00 | CARROSSEL | sim | aguardando | Minha aluna arrematou um imóvel de R$ 140 mil de mercado com R$ 4.321  |
 
 ## Publicados recentes
 

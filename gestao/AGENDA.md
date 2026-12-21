@@ -1,6 +1,6 @@
 # Agenda do Instagram
 
-Atualizado em 20/12/2026, 20:35.
+Atualizado em 20/12/2026, 21:59.
 
 ## Na fila
 
@@ -12,6 +12,7 @@ Atualizado em 20/12/2026, 20:35.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 20/12/2026, 21:59 | REELS | https://www.instagram.com/reel/DhMPrqlup3x/ | Imóvel de leilão ocupado: faz ou foge? |
 | 19/12/2026, 18:56 | REELS | https://www.instagram.com/reel/DhJWBefRKkI/ | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
 | 19/12/2026, 13:02 | CARROSSEL | https://www.instagram.com/p/DhItgvqp36Y/ | Numa conversa, uma pessoa me disse: já fiz curso de leilão e nunca dei |
 | 18/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhGkAm0xCOk/ | A Caixa tem milhares de imóveis à venda com metade do preço ou menos.  |

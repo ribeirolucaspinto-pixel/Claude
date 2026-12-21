@@ -1,6 +1,6 @@
 # Agenda do Instagram
 
-Atualizado em 21/12/2026, 09:56.
+Atualizado em 21/12/2026, 10:41.
 
 ## Na fila
 
@@ -9,20 +9,20 @@ Atualizado em 21/12/2026, 09:56.
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
 | 21/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno achou uma sala comercial avaliada em R$ 450 mil por R$ 144 m |
 | 21/12/2026, 17:00 | REELS | sim | aguardando | Leilão da Caixa: faz ou foge? |
-| 22/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com des |
+| 22/12/2026, 08:00 | CARROSSEL | sim | aguardando | A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com des |
 | 22/12/2026, 12:00 | CARROSSEL | sim | aguardando | Minha aluna arrematou um apartamento com 1% do bolso. E quem contou o  |
 | 22/12/2026, 17:00 | REELS | sim | aguardando | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
-| 23/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | A escala 6x1 acabou. E o imóvel novo pode ficar até 5,5% mais caro. |
+| 23/12/2026, 08:00 | CARROSSEL | sim | aguardando | A escala 6x1 acabou. E o imóvel novo pode ficar até 5,5% mais caro. |
 | 23/12/2026, 12:00 | CARROSSEL | sim | aguardando | Uma pessoa me disse numa conversa: eu não tenho coragem de tirar uma f |
-| 24/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
+| 24/12/2026, 08:00 | CARROSSEL | sim | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
 | 24/12/2026, 12:00 | CARROSSEL | sim | aguardando | Primeira casa do meu aluno: arrematou por R$ 26 mil. A Caixa avaliou e |
-| 25/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | A Selic começou 2026 em 15% e termina em 13,75%. Caiu, mas quem espero |
+| 25/12/2026, 08:00 | CARROSSEL | sim | aguardando | A Selic começou 2026 em 15% e termina em 13,75%. Caiu, mas quem espero |
 | 25/12/2026, 12:00 | CARROSSEL | sim | aguardando | Quando o morador quer comprar o imóvel que eu arrematei, eu não faço n |
-| 26/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
+| 26/12/2026, 08:00 | CARROSSEL | sim | aguardando | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
 | 26/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno entrou na mentoria dia 29 de maio. Dois meses depois, já tin |
-| 27/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | O governo estuda tirar o teto de juros do financiamento imobiliário pe |
+| 27/12/2026, 08:00 | CARROSSEL | sim | aguardando | O governo estuda tirar o teto de juros do financiamento imobiliário pe |
 | 27/12/2026, 12:00 | CARROSSEL | sim | aguardando | No encontro da mentoria, analisei ao vivo uma casa de R$ 146 mil. A av |
-| 28/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | Em 1º de janeiro começa a cobrança da CBS, o imposto novo da reforma t |
+| 28/12/2026, 08:00 | CARROSSEL | sim | aguardando | Em 1º de janeiro começa a cobrança da CBS, o imposto novo da reforma t |
 | 28/12/2026, 12:00 | CARROSSEL | sim | aguardando | Lembra do meu aluno que vendeu o imóvel do leilão pro próprio morador? |
 | 29/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno arrematou o primeiro imóvel em Goiás. O morador tinha reform |
 | 30/12/2026, 12:00 | CARROSSEL | sim | aguardando | A avaliação da Caixa veio R$ 21 mil acima da matrícula. E isso mudou o |

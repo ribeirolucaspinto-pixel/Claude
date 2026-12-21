@@ -1,12 +1,14 @@
 # Agenda do Instagram
 
-Atualizado em 21/12/2026, 06:44.
+Atualizado em 21/12/2026, 09:44.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
+| 21/12/2026, 17:00 | REELS | sim | aguardando | Leilão da Caixa: faz ou foge? |
+| 22/12/2026, 17:00 | REELS | sim | aguardando | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
 
 ## Publicados recentes
 

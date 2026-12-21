@@ -1,15 +1,16 @@
 # Agenda do Instagram
 
-Atualizado em 21/12/2026, 10:41.
+Atualizado em 21/12/2026, 10:42.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
+| 21/12/2026, 10:45 | CARROSSEL | sim | aguardando | A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com des |
 | 21/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno achou uma sala comercial avaliada em R$ 450 mil por R$ 144 m |
 | 21/12/2026, 17:00 | REELS | sim | aguardando | Leilão da Caixa: faz ou foge? |
-| 22/12/2026, 08:00 | CARROSSEL | sim | aguardando | A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com des |
+| 22/12/2026, 08:00 | CARROSSEL | sim | aguardando | 84,6 milhões de brasileiros estão com o nome negativado. É o maior núm |
 | 22/12/2026, 12:00 | CARROSSEL | sim | aguardando | Minha aluna arrematou um apartamento com 1% do bolso. E quem contou o  |
 | 22/12/2026, 17:00 | REELS | sim | aguardando | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
 | 23/12/2026, 08:00 | CARROSSEL | sim | aguardando | A escala 6x1 acabou. E o imóvel novo pode ficar até 5,5% mais caro. |

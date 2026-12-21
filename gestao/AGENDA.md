@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 21/12/2026, 16:31.
+Atualizado em 21/12/2026, 17:01.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 21/12/2026, 17:00 | REELS | sim | aguardando | Leilão da Caixa: faz ou foge? |
 | 22/12/2026, 08:00 | CARROSSEL | sim | aguardando | 84,6 milhões de brasileiros estão com o nome negativado. É o maior núm |
 | 22/12/2026, 12:00 | CARROSSEL | sim | aguardando | Minha aluna arrematou um apartamento com 1% do bolso. E quem contou o  |
 | 22/12/2026, 17:00 | REELS | sim | aguardando | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
@@ -39,6 +38,7 @@ Atualizado em 21/12/2026, 16:31.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 21/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhOSZsyhsBa/ | Leilão da Caixa: faz ou foge? |
 | 21/12/2026, 12:21 | CARROSSEL | https://www.instagram.com/p/DhNyZK7hmeM/ | Meu aluno achou uma sala comercial avaliada em R$ 450 mil por R$ 144 m |
 | 21/12/2026, 10:47 | CARROSSEL | https://www.instagram.com/p/DhNnoqKhQE3/ | A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com des |
 | 20/12/2026, 21:59 | REELS | https://www.instagram.com/reel/DhMPrqlup3x/ | Imóvel de leilão ocupado: faz ou foge? |

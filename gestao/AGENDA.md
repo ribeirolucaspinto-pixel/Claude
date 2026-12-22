@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 22/12/2026, 13:12.
+Atualizado em 22/12/2026, 17:01.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 22/12/2026, 17:00 | REELS | sim | aguardando | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
 | 23/12/2026, 08:00 | CARROSSEL | sim | aguardando | A escala 6x1 acabou. E o imóvel novo pode ficar até 5,5% mais caro. |
 | 23/12/2026, 12:00 | CARROSSEL | sim | aguardando | Uma pessoa me disse numa conversa: eu não tenho coragem de tirar uma f |
 | 24/12/2026, 08:00 | CARROSSEL | sim | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
@@ -36,6 +35,7 @@ Atualizado em 22/12/2026, 13:12.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 22/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhQ3MYzhXAj/ | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
 | 22/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhQVDMvBInz/ | Minha aluna arrematou um apartamento com 1% do bolso. E quem contou o  |
 | 22/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhP5kiCBkrj/ | 84,6 milhões de brasileiros estão com o nome negativado. É o maior núm |
 | 21/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhOSZsyhsBa/ | Leilão da Caixa: faz ou foge? |

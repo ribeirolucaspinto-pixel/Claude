@@ -11,8 +11,5 @@
     "fila/midia/20261223-1200-carrossel-historia-medo-familia/05.jpg",
     "fila/midia/20261223-1200-carrossel-historia-medo-familia/06.jpg",
     "fila/midia/20261223-1200-carrossel-historia-medo-familia/07.jpg"
-  ],
-  "status": "erro",
-  "erro": "Instagram POST 17841470362498500/media: 401 {\"message\":\"Error validating access token: Session has expired on Wednesday, 23-Dec-26 05:00:00 PST. The current time is Wednesday, 23-Dec-26 08:16:24 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AwYAcdn0yQUiTKgrSRJlZOq\"}",
-  "tentativas": 3
+  ]
 }

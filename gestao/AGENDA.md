@@ -1,6 +1,6 @@
 # Agenda do Instagram
 
-Atualizado em 23/12/2026, 12:57.
+Atualizado em 23/12/2026, 13:16.
 
 ## Na fila
 
@@ -12,8 +12,10 @@ Atualizado em 23/12/2026, 12:57.
 | 23/12/2026, 17:00 | REELS | sim | aguardando | Um aluno meu arrematou uma casa por R$ 15.300. A Caixa avaliou em R$ 1 |
 | 24/12/2026, 08:00 | CARROSSEL | sim | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
 | 24/12/2026, 12:00 | CARROSSEL | sim | aguardando | Primeira casa do meu aluno: arrematou por R$ 26 mil. A Caixa avaliou e |
+| 24/12/2026, 17:00 | REELS | sim | aguardando | A casa que um aluno meu arrematou tava invadida. Gato de água, gato de |
 | 25/12/2026, 08:00 | CARROSSEL | sim | aguardando | A Selic começou 2026 em 15% e termina em 13,75%. Caiu, mas quem espero |
 | 25/12/2026, 12:00 | CARROSSEL | sim | aguardando | Quando o morador quer comprar o imóvel que eu arrematei, eu não faço n |
+| 25/12/2026, 17:00 | REELS | sim | aguardando | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
 | 26/12/2026, 08:00 | CARROSSEL | sim | aguardando | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
 | 26/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno entrou na mentoria dia 29 de maio. Dois meses depois, já tin |
 | 27/12/2026, 08:00 | CARROSSEL | sim | aguardando | O governo estuda tirar o teto de juros do financiamento imobiliário pe |

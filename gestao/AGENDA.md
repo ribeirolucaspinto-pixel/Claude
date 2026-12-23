@@ -1,6 +1,6 @@
 # Agenda do Instagram
 
-Atualizado em 23/12/2026, 08:02.
+Atualizado em 23/12/2026, 08:16.
 
 ## Na fila
 
@@ -8,6 +8,7 @@ Atualizado em 23/12/2026, 08:02.
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
 | 23/12/2026, 12:00 | CARROSSEL | sim | aguardando | Uma pessoa me disse numa conversa: eu não tenho coragem de tirar uma f |
+| 23/12/2026, 15:00 | CARROSSEL | sim | aguardando | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
 | 24/12/2026, 08:00 | CARROSSEL | sim | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
 | 24/12/2026, 12:00 | CARROSSEL | sim | aguardando | Primeira casa do meu aluno: arrematou por R$ 26 mil. A Caixa avaliou e |
 | 25/12/2026, 08:00 | CARROSSEL | sim | aguardando | A Selic começou 2026 em 15% e termina em 13,75%. Caiu, mas quem espero |

@@ -1,6 +1,6 @@
 # Relatório do @souolucasribeiro
 
-Atualizado em 2026-12-22. Seguidores: **32605**.
+Atualizado em 2026-12-23. Seguidores: **32623**.
 
 Score = (comentários + compartilhamentos + salvamentos) por mil contas alcançadas.
 
@@ -8,10 +8,10 @@ Score = (comentários + compartilhamentos + salvamentos) por mil contas alcança
 
 | Data | Tipo | Score | Alcance | Coment. | Compart. | Salvos | Curtidas | Post |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | REELS | 43 | 349 | 6 | 5 | 4 | 5 | [Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo passar.](https://www.instagram.com/reel/Dg-1uJkhb8j/) |
-| 2026-12-09 | REELS | 37.3 | 1715 | 15 | 25 | 24 | 44 | [Imposto no imóvel: isso presta ou é melhor fugir?](https://www.instagram.com/reel/Dgvy2hTOmm4/) |
-| 2026-12-18 | REELS | 34.5 | 290 | 1 | 4 | 5 | 5 | [A Caixa tem milhares de imóveis à venda com metade do preço ou menos. E a galera](https://www.instagram.com/reel/DhGkAm0xCOk/) |
-| 2026-12-21 | CARROSSEL | 27.8 | 180 | 4 | 1 | 0 | 0 | [A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com desconto de a](https://www.instagram.com/p/DhNnoqKhQE3/) |
+| 2026-12-21 | CARROSSEL | 45 | 222 | 7 | 3 | 0 | 0 | [A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com desconto de a](https://www.instagram.com/p/DhNnoqKhQE3/) |
+| 2026-12-15 | REELS | 42.9 | 350 | 6 | 5 | 4 | 5 | [Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo passar.](https://www.instagram.com/reel/Dg-1uJkhb8j/) |
+| 2026-12-09 | REELS | 37.3 | 1717 | 15 | 25 | 24 | 44 | [Imposto no imóvel: isso presta ou é melhor fugir?](https://www.instagram.com/reel/Dgvy2hTOmm4/) |
+| 2026-12-18 | REELS | 34 | 294 | 1 | 4 | 5 | 5 | [A Caixa tem milhares de imóveis à venda com metade do preço ou menos. E a galera](https://www.instagram.com/reel/DhGkAm0xCOk/) |
 | 2026-12-05 | CARROSSEL | 23.5 | 595 | 2 | 6 | 6 | 3 | [Atrasou o financiamento da Caixa? Tem um prazo que, se passar, pagar o atraso nã](https://www.instagram.com/p/DgkWK6giHEw/) |
 
 ## 5 piores

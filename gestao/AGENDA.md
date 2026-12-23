@@ -1,15 +1,14 @@
 # Agenda do Instagram
 
-Atualizado em 23/12/2026, 13:16.
+Atualizado em 23/12/2026, 15:35.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 23/12/2026, 12:00 | CARROSSEL | sim | erro: Instagram POST 17841470362498500/media: 401 {"message":"Error validati | Uma pessoa me disse numa conversa: eu não tenho coragem de tirar uma f |
-| 23/12/2026, 15:00 | CARROSSEL | sim | aguardando | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
-| 23/12/2026, 17:00 | REELS | sim | aguardando | Um aluno meu arrematou uma casa por R$ 15.300. A Caixa avaliou em R$ 1 |
+| 23/12/2026, 17:30 | CARROSSEL | sim | aguardando | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
+| 23/12/2026, 19:00 | REELS | sim | aguardando | Um aluno meu arrematou uma casa por R$ 15.300. A Caixa avaliou em R$ 1 |
 | 24/12/2026, 08:00 | CARROSSEL | sim | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
 | 24/12/2026, 12:00 | CARROSSEL | sim | aguardando | Primeira casa do meu aluno: arrematou por R$ 26 mil. A Caixa avaliou e |
 | 24/12/2026, 17:00 | REELS | sim | aguardando | A casa que um aluno meu arrematou tava invadida. Gato de água, gato de |
@@ -38,6 +37,7 @@ Atualizado em 23/12/2026, 13:16.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 23/12/2026, 15:35 | CARROSSEL | https://www.instagram.com/p/DhTSQXIMqK-/ | Uma pessoa me disse numa conversa: eu não tenho coragem de tirar uma f |
 | 23/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhSeXqlQH2B/ | A escala 6x1 acabou. E o imóvel novo pode ficar até 5,5% mais caro. |
 | 22/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhQ3MYzhXAj/ | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
 | 22/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhQVDMvBInz/ | Minha aluna arrematou um apartamento com 1% do bolso. E quem contou o  |

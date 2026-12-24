@@ -1,25 +1,26 @@
 # Agenda do Instagram
 
-Atualizado em 24/12/2026, 04:54.
+Atualizado em 24/12/2026, 05:59.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 24/12/2026, 08:00 | CARROSSEL | sim | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
+| 24/12/2026, 08:00 | CARROSSEL | sim | aguardando | Até o Thiago Nigro admitiu: a bolsa brasileira perdeu pra inflação. |
 | 24/12/2026, 12:00 | CARROSSEL | sim | aguardando | Primeira casa do meu aluno: arrematou por R$ 26 mil. A Caixa avaliou e |
 | 24/12/2026, 17:00 | REELS | sim | aguardando | A casa que um aluno meu arrematou tava invadida. Gato de água, gato de |
-| 25/12/2026, 08:00 | CARROSSEL | sim | aguardando | A Selic começou 2026 em 15% e termina em 13,75%. Caiu, mas quem espero |
+| 25/12/2026, 08:00 | CARROSSEL | sim | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
 | 25/12/2026, 12:00 | CARROSSEL | sim | aguardando | Quando o morador quer comprar o imóvel que eu arrematei, eu não faço n |
 | 25/12/2026, 17:00 | REELS | sim | aguardando | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
-| 26/12/2026, 08:00 | CARROSSEL | sim | aguardando | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
+| 26/12/2026, 08:00 | CARROSSEL | sim | aguardando | A Selic começou 2026 em 15% e termina em 13,75%. Caiu, mas quem espero |
 | 26/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno entrou na mentoria dia 29 de maio. Dois meses depois, já tin |
 | 26/12/2026, 17:00 | REELS | sim | aguardando | Os bancos subiram o juro do financiamento. E eu continuo financiando i |
-| 27/12/2026, 08:00 | CARROSSEL | sim | aguardando | O governo estuda tirar o teto de juros do financiamento imobiliário pe |
+| 27/12/2026, 08:00 | CARROSSEL | sim | aguardando | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
 | 27/12/2026, 12:00 | CARROSSEL | sim | aguardando | No encontro da mentoria, analisei ao vivo uma casa de R$ 146 mil. A av |
-| 28/12/2026, 08:00 | CARROSSEL | sim | aguardando | Em 1º de janeiro começa a cobrança da CBS, o imposto novo da reforma t |
+| 28/12/2026, 08:00 | CARROSSEL | sim | aguardando | O governo estuda tirar o teto de juros do financiamento imobiliário pe |
 | 28/12/2026, 12:00 | CARROSSEL | sim | aguardando | Lembra do meu aluno que vendeu o imóvel do leilão pro próprio morador? |
+| 29/12/2026, 08:00 | CARROSSEL | sim | aguardando | Em 1º de janeiro começa a cobrança da CBS, o imposto novo da reforma t |
 | 29/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno arrematou o primeiro imóvel em Goiás. O morador tinha reform |
 | 30/12/2026, 12:00 | CARROSSEL | sim | aguardando | A avaliação da Caixa veio R$ 21 mil acima da matrícula. E isso mudou o |
 | 31/12/2026, 12:00 | CARROSSEL | sim | aguardando | Arrematou. E agora? É aqui que muita gente perde dinheiro. |

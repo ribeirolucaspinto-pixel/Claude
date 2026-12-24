@@ -1,6 +1,6 @@
 # Agenda do Instagram
 
-Atualizado em 23/12/2026, 22:31.
+Atualizado em 24/12/2026, 04:51.
 
 ## Na fila
 
@@ -15,6 +15,7 @@ Atualizado em 23/12/2026, 22:31.
 | 25/12/2026, 17:00 | REELS | sim | aguardando | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
 | 26/12/2026, 08:00 | CARROSSEL | sim | aguardando | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
 | 26/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno entrou na mentoria dia 29 de maio. Dois meses depois, já tin |
+| 26/12/2026, 17:00 | REELS | sim | aguardando | Os bancos subiram o juro do financiamento. E eu continuo financiando i |
 | 27/12/2026, 08:00 | CARROSSEL | sim | aguardando | O governo estuda tirar o teto de juros do financiamento imobiliário pe |
 | 27/12/2026, 12:00 | CARROSSEL | sim | aguardando | No encontro da mentoria, analisei ao vivo uma casa de R$ 146 mil. A av |
 | 28/12/2026, 08:00 | CARROSSEL | sim | aguardando | Em 1º de janeiro começa a cobrança da CBS, o imposto novo da reforma t |

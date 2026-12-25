@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 25/12/2026, 05:44.
+Atualizado em 25/12/2026, 08:02.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 25/12/2026, 08:00 | CARROSSEL | sim | aguardando | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
 | 25/12/2026, 12:00 | CARROSSEL | sim | aguardando | Quando o morador quer comprar o imóvel que eu arrematei, eu não faço n |
 | 25/12/2026, 17:00 | REELS | sim | aguardando | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
 | 26/12/2026, 08:00 | CARROSSEL | sim | aguardando | A Selic começou 2026 em 15% e termina em 13,75%. Caiu, mas quem espero |
@@ -36,6 +35,7 @@ Atualizado em 25/12/2026, 05:44.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 25/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhXn-38HC-R/ | Os brasileiros tiraram R$ 10,9 bilhões da poupança em novembro. É o pi |
 | 24/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhWAznMh12A/ | A casa que um aluno meu arrematou tava invadida. Gato de água, gato de |
 | 24/12/2026, 12:03 | CARROSSEL | https://www.instagram.com/p/DhVesabv059/ | Primeira casa do meu aluno: arrematou por R$ 26 mil. A Caixa avaliou e |
 | 24/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhVDL0rpcCF/ | Até o Thiago Nigro admitiu: a bolsa brasileira perdeu pra inflação. |

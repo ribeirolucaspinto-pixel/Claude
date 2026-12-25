@@ -1,6 +1,6 @@
 # Agenda do Instagram
 
-Atualizado em 25/12/2026, 04:40.
+Atualizado em 25/12/2026, 04:59.
 
 ## Na fila
 
@@ -15,6 +15,7 @@ Atualizado em 25/12/2026, 04:40.
 | 26/12/2026, 17:00 | REELS | sim | aguardando | Os bancos subiram o juro do financiamento. E eu continuo financiando i |
 | 27/12/2026, 08:00 | CARROSSEL | sim | aguardando | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
 | 27/12/2026, 12:00 | CARROSSEL | sim | aguardando | No encontro da mentoria, analisei ao vivo uma casa de R$ 146 mil. A av |
+| 27/12/2026, 17:00 | REELS | sim | aguardando | Quanto dinheiro precisa pra comprar o primeiro imóvel de leilão em 202 |
 | 28/12/2026, 08:00 | CARROSSEL | sim | aguardando | O governo estuda tirar o teto de juros do financiamento imobiliário pe |
 | 28/12/2026, 12:00 | CARROSSEL | sim | aguardando | Lembra do meu aluno que vendeu o imóvel do leilão pro próprio morador? |
 | 29/12/2026, 08:00 | CARROSSEL | sim | aguardando | Em 1º de janeiro começa a cobrança da CBS, o imposto novo da reforma t |

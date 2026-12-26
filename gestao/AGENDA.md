@@ -1,6 +1,6 @@
 # Agenda do Instagram
 
-Atualizado em 25/12/2026, 21:37.
+Atualizado em 26/12/2026, 03:43.
 
 ## Na fila
 

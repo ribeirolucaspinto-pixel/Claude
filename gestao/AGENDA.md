@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 26/12/2026, 15:40.
+Atualizado em 26/12/2026, 17:03.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 26/12/2026, 17:00 | REELS | sim | aguardando | Os bancos subiram o juro do financiamento. E eu continuo financiando i |
 | 27/12/2026, 08:00 | CARROSSEL | sim | aguardando | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
 | 27/12/2026, 12:00 | CARROSSEL | sim | aguardando | No encontro da mentoria, analisei ao vivo uma casa de R$ 146 mil. A av |
 | 27/12/2026, 17:00 | REELS | sim | aguardando | Quanto dinheiro precisa pra comprar o primeiro imóvel de leilão em 202 |
@@ -31,6 +30,7 @@ Atualizado em 26/12/2026, 15:40.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 26/12/2026, 17:03 | REELS | https://www.instagram.com/reel/DhbKk9Suhn9/ | Os bancos subiram o juro do financiamento. E eu continuo financiando i |
 | 26/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhaoOwHlWXf/ | Meu aluno entrou na mentoria dia 29 de maio. Dois meses depois, já tin |
 | 26/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhaMxsRhLzf/ | A Selic começou 2026 em 15% e termina em 13,75%. Caiu, mas quem espero |
 | 25/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhYloglANIS/ | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
@@ -60,4 +60,3 @@ Atualizado em 26/12/2026, 15:40.
 | 16/12/2026, 08:41 | CARROSSEL | https://www.instagram.com/p/DhAhQHqmm_a/ | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
 | 15/12/2026, 17:02 | REELS | https://www.instagram.com/reel/Dg-1uJkhb8j/ | Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo |
 | 14/12/2026, 17:26 | REELS | https://www.instagram.com/reel/Dg8TsaGBL_R/ | Piso estufado assim assusta muita gente. Pra mim é oportunidade. |
-| 30/10/2026, 08:38 | CARROSSEL | https://www.instagram.com/p/DfHfgSfmMTA/ | Um aluno ouviu do ocupante: “pode comprar que eu compro de você”. Ele  |

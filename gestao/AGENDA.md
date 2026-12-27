@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 27/12/2026, 08:02.
+Atualizado em 27/12/2026, 12:02.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 27/12/2026, 12:00 | CARROSSEL | sim | aguardando | No encontro da mentoria, analisei ao vivo uma casa de R$ 146 mil. A av |
 | 27/12/2026, 17:00 | REELS | sim | aguardando | Quanto dinheiro precisa pra comprar o primeiro imóvel de leilão em 202 |
 | 28/12/2026, 08:00 | CARROSSEL | sim | aguardando | O governo estuda tirar o teto de juros do financiamento imobiliário pe |
 | 28/12/2026, 12:00 | CARROSSEL | sim | aguardando | Lembra do meu aluno que vendeu o imóvel do leilão pro próprio morador? |
@@ -29,6 +28,7 @@ Atualizado em 27/12/2026, 08:02.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 27/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhdNAzJQHLP/ | No encontro da mentoria, analisei ao vivo uma casa de R$ 146 mil. A av |
 | 27/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhcxjcSQ2iv/ | Cada vez menos dono de imóvel quer vender. A intenção de venda caiu de |
 | 26/12/2026, 17:03 | REELS | https://www.instagram.com/reel/DhbKk9Suhn9/ | Os bancos subiram o juro do financiamento. E eu continuo financiando i |
 | 26/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhaoOwHlWXf/ | Meu aluno entrou na mentoria dia 29 de maio. Dois meses depois, já tin |
@@ -58,4 +58,3 @@ Atualizado em 27/12/2026, 08:02.
 | 17/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhD_PFJCRP9/ | Leilão judicial parcelado é sem juros. Mas tem duas coisas que pouca g |
 | 16/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhBabObhwG0/ | Arrematar pra vender ou pra alugar? A resposta depende do seu caixa. |
 | 16/12/2026, 08:41 | CARROSSEL | https://www.instagram.com/p/DhAhQHqmm_a/ | O devedor quitou a dívida depois do leilão e tentou desfazer a venda.  |
-| 15/12/2026, 17:02 | REELS | https://www.instagram.com/reel/Dg-1uJkhb8j/ | Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo |

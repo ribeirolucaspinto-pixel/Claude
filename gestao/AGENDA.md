@@ -1,6 +1,6 @@
 # Agenda do Instagram
 
-Atualizado em 28/12/2026, 08:02.
+Atualizado em 28/12/2026, 08:08.
 
 ## Na fila
 
@@ -9,7 +9,7 @@ Atualizado em 28/12/2026, 08:02.
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
 | 28/12/2026, 12:00 | CARROSSEL | sim | aguardando | Lembra do meu aluno que vendeu o imóvel do leilão pro próprio morador? |
 | 28/12/2026, 17:00 | REELS | sim | aguardando | Tenho imóvel em mais de 10 estados. E um na Pensilvânia, nos Estados U |
-| 29/12/2026, 08:00 | CARROSSEL | sim | aguardando | Em 1º de janeiro começa a cobrança da CBS, o imposto novo da reforma t |
+| 29/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | A reforma tributária não começa mais em 1º de janeiro. A cobrança da C |
 | 29/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno arrematou o primeiro imóvel em Goiás. O morador tinha reform |
 | 30/12/2026, 12:00 | CARROSSEL | sim | aguardando | A avaliação da Caixa veio R$ 21 mil acima da matrícula. E isso mudou o |
 | 31/12/2026, 12:00 | CARROSSEL | sim | aguardando | Arrematou. E agora? É aqui que muita gente perde dinheiro. |

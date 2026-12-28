@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 28/12/2026, 12:51.
+Atualizado em 28/12/2026, 17:02.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 28/12/2026, 17:00 | REELS | sim | aguardando | Tenho imóvel em mais de 10 estados. E um na Pensilvânia, nos Estados U |
 | 29/12/2026, 08:00 | CARROSSEL | NÃO | aguardando | A reforma tributária não começa mais em 1º de janeiro. A cobrança da C |
 | 29/12/2026, 12:00 | CARROSSEL | sim | aguardando | Meu aluno arrematou o primeiro imóvel em Goiás. O morador tinha reform |
 | 30/12/2026, 12:00 | CARROSSEL | sim | aguardando | A avaliação da Caixa veio R$ 21 mil acima da matrícula. E isso mudou o |
@@ -25,6 +24,7 @@ Atualizado em 28/12/2026, 12:51.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 28/12/2026, 17:02 | REELS | https://www.instagram.com/reel/DhgUGjkOtig/ | Tenho imóvel em mais de 10 estados. E um na Pensilvânia, nos Estados U |
 | 28/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhfxzgKhrgM/ | Lembra do meu aluno que vendeu o imóvel do leilão pro próprio morador? |
 | 28/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhfWWvEwZnL/ | O governo estuda tirar o teto de juros do financiamento imobiliário pe |
 | 27/12/2026, 17:03 | REELS | https://www.instagram.com/reel/DhdvaQzt_eq/ | Quanto dinheiro precisa pra comprar o primeiro imóvel de leilão em 202 |
@@ -54,4 +54,3 @@ Atualizado em 28/12/2026, 12:51.
 | 19/12/2026, 13:02 | CARROSSEL | https://www.instagram.com/p/DhItgvqp36Y/ | Numa conversa, uma pessoa me disse: já fiz curso de leilão e nunca dei |
 | 18/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhGkAm0xCOk/ | A Caixa tem milhares de imóveis à venda com metade do preço ou menos.  |
 | 18/12/2026, 15:17 | REELS | https://www.instagram.com/reel/DhGYGL0N19d/ | Todo mundo comemorou a queda dos juros do Minha Casa, Minha Vida pensa |
-| 18/12/2026, 09:43 | CARROSSEL | https://www.instagram.com/p/DhFx5_Jn4p5/ | O governo baixou os juros do Minha Casa, Minha Vida. E isso mexe com q |

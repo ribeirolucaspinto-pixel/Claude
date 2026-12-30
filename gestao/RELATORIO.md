@@ -1,6 +1,6 @@
 # Relatório do @souolucasribeiro
 
-Atualizado em 2026-12-29. Seguidores: **32828**.
+Atualizado em 2026-12-30. Seguidores: **32847**.
 
 Score = (comentários + compartilhamentos + salvamentos) por mil contas alcançadas.
 
@@ -11,7 +11,7 @@ Score = (comentários + compartilhamentos + salvamentos) por mil contas alcança
 | 2026-12-15 | REELS | 42.9 | 373 | 6 | 6 | 4 | 5 | [Imóvel de leilão ocupado eu compro. Desocupado, muitas vezes, eu deixo passar.](https://www.instagram.com/reel/Dg-1uJkhb8j/) |
 | 2026-12-21 | CARROSSEL | 42.3 | 284 | 9 | 3 | 0 | 1 | [A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com desconto de a](https://www.instagram.com/p/DhNnoqKhQE3/) |
 | 2026-12-09 | REELS | 37 | 1732 | 15 | 25 | 24 | 46 | [Imposto no imóvel: isso presta ou é melhor fugir?](https://www.instagram.com/reel/Dgvy2hTOmm4/) |
-| 2026-12-18 | REELS | 33 | 333 | 1 | 5 | 5 | 6 | [A Caixa tem milhares de imóveis à venda com metade do preço ou menos. E a galera](https://www.instagram.com/reel/DhGkAm0xCOk/) |
+| 2026-12-18 | REELS | 32.9 | 334 | 1 | 5 | 5 | 6 | [A Caixa tem milhares de imóveis à venda com metade do preço ou menos. E a galera](https://www.instagram.com/reel/DhGkAm0xCOk/) |
 | 2026-12-21 | REELS | 28.5 | 386 | 7 | 1 | 3 | 7 | [Leilão da Caixa: faz ou foge?](https://www.instagram.com/reel/DhOSZsyhsBa/) |
 
 ## 5 piores

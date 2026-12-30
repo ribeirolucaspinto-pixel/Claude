@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 30/12/2026, 06:56.
+Atualizado em 30/12/2026, 08:02.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 30/12/2026, 08:00 | CARROSSEL | sim | aguardando | O custo pra construir um imóvel subiu 6,78% em 2026, mais que os 6,10% |
 | 30/12/2026, 12:00 | CARROSSEL | sim | aguardando | A avaliação da Caixa veio R$ 21 mil acima da matrícula. E isso mudou o |
 | 31/12/2026, 08:00 | CARROSSEL | sim | aguardando | O aluguel residencial subiu 7,91% em 2026, até novembro, quase o dobro |
 | 31/12/2026, 12:00 | CARROSSEL | sim | aguardando | Arrematou. E agora? É aqui que muita gente perde dinheiro. |
@@ -28,6 +27,7 @@ Atualizado em 30/12/2026, 06:56.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 30/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/Dhkf8skhxzy/ | O custo pra construir um imóvel subiu 6,78% em 2026, mais que os 6,10% |
 | 29/12/2026, 12:12 | CARROSSEL | https://www.instagram.com/p/DhiXujBFqgA/ | A reforma tributária não começa mais em 1º de janeiro. A cobrança da C |
 | 29/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhiWoEeBsF9/ | Meu aluno arrematou o primeiro imóvel em Goiás. O morador tinha reform |
 | 28/12/2026, 17:02 | REELS | https://www.instagram.com/reel/DhgUGjkOtig/ | Tenho imóvel em mais de 10 estados. E um na Pensilvânia, nos Estados U |
@@ -57,4 +57,3 @@ Atualizado em 30/12/2026, 06:56.
 | 21/12/2026, 10:47 | CARROSSEL | https://www.instagram.com/p/DhNnoqKhQE3/ | A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com des |
 | 20/12/2026, 21:59 | REELS | https://www.instagram.com/reel/DhMPrqlup3x/ | Imóvel de leilão ocupado: faz ou foge? |
 | 19/12/2026, 18:56 | REELS | https://www.instagram.com/reel/DhJWBefRKkI/ | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
-| 19/12/2026, 13:02 | CARROSSEL | https://www.instagram.com/p/DhItgvqp36Y/ | Numa conversa, uma pessoa me disse: já fiz curso de leilão e nunca dei |

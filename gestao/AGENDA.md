@@ -1,14 +1,16 @@
 # Agenda do Instagram
 
-Atualizado em 30/12/2026, 12:02.
+Atualizado em 30/12/2026, 12:12.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
+| 30/12/2026, 17:00 | REELS | sim | aguardando | Esse imóvel tem IPTU atrasado. E quem arremata não paga. |
 | 31/12/2026, 08:00 | CARROSSEL | sim | aguardando | O aluguel residencial subiu 7,91% em 2026, até novembro, quase o dobro |
 | 31/12/2026, 12:00 | CARROSSEL | sim | aguardando | Arrematou. E agora? É aqui que muita gente perde dinheiro. |
+| 31/12/2026, 17:00 | REELS | sim | aguardando | Vendeu mais de 3 imóveis num ano? Com a reforma tributária, você passa |
 | 01/01/2027, 08:00 | CARROSSEL | sim | aguardando | Usar o FGTS do jeito certo no financiamento pode cortar quase metade d |
 | 01/01/2027, 12:00 | CARROSSEL | sim | aguardando | Quem trabalha há 16 anos em banco me disse: eu vendo financiamento a v |
 | 02/01/2027, 08:00 | CARROSSEL | sim | aguardando | Pra conseguir comprar ou alugar, 31% das pessoas abririam mão da área  |

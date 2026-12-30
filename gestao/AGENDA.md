@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 30/12/2026, 14:32.
+Atualizado em 30/12/2026, 17:03.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 30/12/2026, 17:00 | REELS | sim | aguardando | Esse imóvel tem IPTU atrasado. E quem arremata não paga. |
 | 31/12/2026, 08:00 | CARROSSEL | sim | aguardando | O aluguel residencial subiu 7,91% em 2026, até novembro, quase o dobro |
 | 31/12/2026, 12:00 | CARROSSEL | sim | aguardando | Arrematou. E agora? É aqui que muita gente perde dinheiro. |
 | 31/12/2026, 17:00 | REELS | sim | aguardando | Vendeu mais de 3 imóveis num ano? Com a reforma tributária, você passa |
@@ -28,6 +27,7 @@ Atualizado em 30/12/2026, 14:32.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 30/12/2026, 17:03 | REELS | https://www.instagram.com/reel/Dhldw1whtKu/ | Esse imóvel tem IPTU atrasado. E quem arremata não paga. |
 | 30/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/Dhk7aBnH91i/ | A avaliação da Caixa veio R$ 21 mil acima da matrícula. E isso mudou o |
 | 30/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/Dhkf8skhxzy/ | O custo pra construir um imóvel subiu 6,78% em 2026, mais que os 6,10% |
 | 29/12/2026, 12:12 | CARROSSEL | https://www.instagram.com/p/DhiXujBFqgA/ | A reforma tributária não começa mais em 1º de janeiro. A cobrança da C |
@@ -57,4 +57,3 @@ Atualizado em 30/12/2026, 14:32.
 | 21/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhOSZsyhsBa/ | Leilão da Caixa: faz ou foge? |
 | 21/12/2026, 12:21 | CARROSSEL | https://www.instagram.com/p/DhNyZK7hmeM/ | Meu aluno achou uma sala comercial avaliada em R$ 450 mil por R$ 144 m |
 | 21/12/2026, 10:47 | CARROSSEL | https://www.instagram.com/p/DhNnoqKhQE3/ | A Caixa já marcou os primeiros leilões de 2027: 1.113 imóveis, com des |
-| 20/12/2026, 21:59 | REELS | https://www.instagram.com/reel/DhMPrqlup3x/ | Imóvel de leilão ocupado: faz ou foge? |

@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 31/12/2026, 16:02.
+Atualizado em 31/12/2026, 17:03.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 31/12/2026, 17:00 | REELS | sim | aguardando | Vendeu mais de 3 imóveis num ano? Com a reforma tributária, você passa |
 | 01/01/2027, 08:00 | CARROSSEL | sim | aguardando | Usar o FGTS do jeito certo no financiamento pode cortar quase metade d |
 | 01/01/2027, 12:00 | CARROSSEL | sim | aguardando | Quem trabalha há 16 anos em banco me disse: eu vendo financiamento a v |
 | 02/01/2027, 08:00 | CARROSSEL | sim | aguardando | Pra conseguir comprar ou alugar, 31% das pessoas abririam mão da área  |
@@ -25,6 +24,7 @@ Atualizado em 31/12/2026, 16:02.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 31/12/2026, 17:03 | REELS | https://www.instagram.com/reel/DhoCk3BOEH-/ | Vendeu mais de 3 imóveis num ano? Com a reforma tributária, você passa |
 | 31/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhngLDBN30-/ | Arrematou. E agora? É aqui que muita gente perde dinheiro. |
 | 31/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhnEvkXtvxm/ | O aluguel residencial subiu 7,91% em 2026, até novembro, quase o dobro |
 | 30/12/2026, 17:03 | REELS | https://www.instagram.com/reel/Dhldw1whtKu/ | Esse imóvel tem IPTU atrasado. E quem arremata não paga. |
@@ -54,4 +54,3 @@ Atualizado em 31/12/2026, 16:02.
 | 22/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhQ3MYzhXAj/ | Compraria ou não compraria? Leilão de imóveis pra iniciantes. |
 | 22/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhQVDMvBInz/ | Minha aluna arrematou um apartamento com 1% do bolso. E quem contou o  |
 | 22/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhP5kiCBkrj/ | 84,6 milhões de brasileiros estão com o nome negativado. É o maior núm |
-| 21/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhOSZsyhsBa/ | Leilão da Caixa: faz ou foge? |

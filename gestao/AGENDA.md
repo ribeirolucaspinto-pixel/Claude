@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 31/12/2026, 08:37.
+Atualizado em 31/12/2026, 12:02.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 31/12/2026, 12:00 | CARROSSEL | sim | aguardando | Arrematou. E agora? É aqui que muita gente perde dinheiro. |
 | 31/12/2026, 17:00 | REELS | sim | aguardando | Vendeu mais de 3 imóveis num ano? Com a reforma tributária, você passa |
 | 01/01/2027, 08:00 | CARROSSEL | sim | aguardando | Usar o FGTS do jeito certo no financiamento pode cortar quase metade d |
 | 01/01/2027, 12:00 | CARROSSEL | sim | aguardando | Quem trabalha há 16 anos em banco me disse: eu vendo financiamento a v |
@@ -26,6 +25,7 @@ Atualizado em 31/12/2026, 08:37.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 31/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhngLDBN30-/ | Arrematou. E agora? É aqui que muita gente perde dinheiro. |
 | 31/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhnEvkXtvxm/ | O aluguel residencial subiu 7,91% em 2026, até novembro, quase o dobro |
 | 30/12/2026, 17:03 | REELS | https://www.instagram.com/reel/Dhldw1whtKu/ | Esse imóvel tem IPTU atrasado. E quem arremata não paga. |
 | 30/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/Dhk7aBnH91i/ | A avaliação da Caixa veio R$ 21 mil acima da matrícula. E isso mudou o |
@@ -55,4 +55,3 @@ Atualizado em 31/12/2026, 08:37.
 | 22/12/2026, 12:02 | CARROSSEL | https://www.instagram.com/p/DhQVDMvBInz/ | Minha aluna arrematou um apartamento com 1% do bolso. E quem contou o  |
 | 22/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhP5kiCBkrj/ | 84,6 milhões de brasileiros estão com o nome negativado. É o maior núm |
 | 21/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhOSZsyhsBa/ | Leilão da Caixa: faz ou foge? |
-| 21/12/2026, 12:21 | CARROSSEL | https://www.instagram.com/p/DhNyZK7hmeM/ | Meu aluno achou uma sala comercial avaliada em R$ 450 mil por R$ 144 m |

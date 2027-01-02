@@ -1,13 +1,12 @@
 # Agenda do Instagram
 
-Atualizado em 02/01/2027, 08:02.
+Atualizado em 02/01/2027, 12:02.
 
 ## Na fila
 
 | Quando | Tipo | Aprovado | Status | Primeira linha |
 |---|---|---|---|---|
 | 30/10/2026, 15:30 | FEED | NÃO | aguardando | Mudou o jogo no leilão da Caixa. |
-| 02/01/2027, 12:00 | CARROSSEL | sim | aguardando | Uma pessoa que já investe em Airbnb me disse: tenho dinheiro, mas tenh |
 | 03/01/2027, 08:00 | CARROSSEL | sim | aguardando | Os fundos imobiliários estão sendo negociados na bolsa com quase 18% d |
 | 03/01/2027, 12:00 | CARROSSEL | sim | aguardando | Quem é engenheiro PJ me disse: minha renda não é fixa, banco nenhum va |
 | 04/01/2027, 08:00 | CARROSSEL | sim | aguardando | O presidente da ABMI diz que o primeiro trimestre de 2027 vai ser difí |
@@ -21,6 +20,7 @@ Atualizado em 02/01/2027, 08:02.
 
 | Publicado | Tipo | Link | Primeira linha |
 |---|---|---|---|
+| 02/01/2027, 12:02 | CARROSSEL | https://www.instagram.com/p/Dhspz2uvVwY/ | Uma pessoa que já investe em Airbnb me disse: tenho dinheiro, mas tenh |
 | 02/01/2027, 08:02 | CARROSSEL | https://www.instagram.com/p/DhsOTz2MjWV/ | Pra conseguir comprar ou alugar, 31% das pessoas abririam mão da área  |
 | 01/01/2027, 12:02 | CARROSSEL | https://www.instagram.com/p/DhqE_ylw7tm/ | Quem trabalha há 16 anos em banco me disse: eu vendo financiamento a v |
 | 01/01/2027, 08:02 | CARROSSEL | https://www.instagram.com/p/DhppiXbw2gb/ | Usar o FGTS do jeito certo no financiamento pode cortar quase metade d |
@@ -50,4 +50,3 @@ Atualizado em 02/01/2027, 08:02.
 | 23/12/2026, 19:06 | CARROSSEL | https://www.instagram.com/p/DhTqWFenLIW/ | Paguei R$ 25 mil numa casa que a Caixa avaliou em R$ 113 mil. |
 | 23/12/2026, 17:01 | REELS | https://www.instagram.com/reel/DhTb-vxhVug/ | Um aluno meu arrematou uma casa por R$ 15.300. A Caixa avaliou em R$ 1 |
 | 23/12/2026, 15:35 | CARROSSEL | https://www.instagram.com/p/DhTSQXIMqK-/ | Uma pessoa me disse numa conversa: eu não tenho coragem de tirar uma f |
-| 23/12/2026, 08:02 | CARROSSEL | https://www.instagram.com/p/DhSeXqlQH2B/ | A escala 6x1 acabou. E o imóvel novo pode ficar até 5,5% mais caro. |
